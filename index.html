@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind & Ethers.js</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.13.2/ethers.umd.min.js"></script>
+  </head>
+  <body class="bg-slate-100 h-screen">
+    <div class="flex justify-between items-center p-5">
+      <a href="" class="text-lg font-semibold">Bank</a>
+      <button
+        id="connectButton"
+        class="bg-blue-500 py-2 px-3 rounded-lg text-sm font-semibold text-white"
+      >
+        Connect
+      </button>
+    </div>
+    <main>
+      <section class="mt-10">
+        <h1 id="balanceDisplay" class="text-4xl font-semibold text-center">
+          0
+        </h1>
+        <p class="text-sm font-normal text-black/50 text-center">Balance</p>
+        <div class="flex justify-center items-center gap-5 mt-10">
+          <button
+            id="depositButton"
+            class="bg-blue-500 py-2 px-3 rounded-lg text-sm font-semibold text-white"
+          >
+            Deposit
+          </button>
+          <button
+            id="transferButton"
+            class="bg-blue-500 py-2 px-3 rounded-lg text-sm font-semibold text-white"
+          >
+            Transfer
+          </button>
+          <button
+            id="withdrawlButton"
+            class="bg-red-500 py-2 px-3 rounded-lg text-sm font-semibold text-white"
+          >
+            Withdrawl
+          </button>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
